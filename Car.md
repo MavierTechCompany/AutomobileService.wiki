@@ -86,7 +86,7 @@
 <td align="center">Car()</td>
 <td align="center">-</td>
 <td align="center">public</td>
-<td align="center">Constructor initializing all object fields, including those related to EF.</td>
+<td align="center">Constructor initializing all object fields, including those related to Entity Framework Core.</td>
 </tr>
 
 <tr>
@@ -122,5 +122,12 @@
 <td align="center">void</td>
 <td align="center">public</td>
 <td align="center">A method for validating and setting the generation number. Throws an <i>ForbiddenValueException</i> if the name of the brand does not pass validation.</td>
+</tr>
+
+<tr>
+<td align="center">Equals()</td>
+<td align="center">bool</td>
+<td align="center">public</td>
+<td align="center">An overridden method to check if two objects are equal.</td>
 </tr>
 </table>
