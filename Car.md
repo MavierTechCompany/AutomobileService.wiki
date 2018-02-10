@@ -61,14 +61,14 @@
 <td align="center">Brand</td>
 <td align="center">Brand</td>
 <td align="center">public</td>
-<td align="center">Brand virtual variable for 'one to many' relationship in Entity Framework Core.</td>
+<td align="center">Virtual Brand variable for 'one to many' relationship in Entity Framework Core.</td>
 </tr>
 
 <tr>
 <td align="center">Projects</td>
 <td align="center">List&lt;Project&gt;</td>
 <td align="center">public</td>
-<td align="center">List of projects for 'one to many' relationship in Entity Framework Core.</td>
+<td align="center">Virtual list of projects for 'one to many' relationship in Entity Framework Core.</td>
 </tr>
 </Table>
 
