@@ -1,6 +1,6 @@
 ### Description
 
-* The class describes a comment to the project, created by the user.
+* This class describes a comment to the project, created by the user.
 * This class is responsible for modeling the table representation in the database.
 * This class contains methods responsible for acting on it.
 * This class inherits from the Entity class.
