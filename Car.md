@@ -19,28 +19,28 @@
 <td align="center">BrandName</td>
 <td align="center">string</td>
 <td align="center">public</td>
-<td align="center">The name of the car brand</td>
+<td align="center">The name of the car brand.</td>
 </tr>
 
 <tr>
 <td align="center">Model</td>
 <td align="center">string</td>
 <td align="center">public</td>
-<td align="center">The name of the car model</td>
+<td align="center">The name of the car model.</td>
 </tr>
 
 <tr>
 <td align="center">Horsepower</td>
 <td align="center">int</td>
 <td align="center">public</td>
-<td align="center">The number of horsepower of the car</td>
+<td align="center">The number of horsepower of the car.</td>
 </tr>
 
 <tr>
 <td align="center">Generation</td>
 <td align="center">int</td>
 <td align="center">public</td>
-<td align="center">The car's generation number</td>
+<td align="center">The car's generation number.</td>
 </tr>
 
 <tr>
@@ -61,7 +61,7 @@
 <td align="center">Brand</td>
 <td align="center">Brand</td>
 <td align="center">public</td>
-<td align="center">Virtual Brand variable for 'one to many' relationship in Entity Framework Core.</td>
+<td align="center">Virtual brand variable for 'one to many' relationship in Entity Framework Core.</td>
 </tr>
 
 <tr>
