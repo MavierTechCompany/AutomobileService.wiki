@@ -137,4 +137,11 @@
 <td align="center">private</td>
 <td align="center">A method that compares two objects for equality. Used by the <i>Equals()</i> method.</td>
 </tr>
+
+<tr>
+<td align="center">GetHashCode()</td>
+<td align="center">int</td>
+<td align="center">public</td>
+<td align="center">An overridden method that returns the object's hashcode.</td>
+</tr>
 </table>
