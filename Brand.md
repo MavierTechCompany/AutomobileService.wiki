@@ -40,7 +40,7 @@
 <td align="center">Cars</td>
 <td align="center">List&lt;Car&gt;</td>
 <td align="center">public</td>
-<td align="center">List of cars for 'one to many' relationship in Entity Framework Core.</td>
+<td align="center">Virtual list of cars for 'one to many' relationship in Entity Framework Core.</td>
 </tr>
 </Table>
 
