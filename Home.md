@@ -6,5 +6,4 @@ This wiki contains technical and user documentation.
 
 ***
 
-Project is free to study and use. The goal of the project is to develop our skills and present them to others. </br>
-You can find out more about this in the [about project](About-project) section .
+Project is free to study and use. The goal of the project is to develop our skills and present them to others.</br> More information will be available later.
