@@ -1,8 +1,6 @@
 ### General
-
-<ul style="list-style-type:circle">
-<li><a href="Home">Home</a></li>
-</ul>
+* [Home](Home)
+* [About Project](About-Project)
 
 ### Technical documentation
 <ol>
