@@ -3,9 +3,9 @@
 * [About Project](About-Project)
 
 ### Technical documentation
-1. Models
-   * [Car](Car)
-   * Project
-
-2. Repositories
-   * CarRepository
+<ol>
+<li>Models
+<ul>
+<li><a href="Car">Car</a></li></li>
+</ul>
+</ol>
