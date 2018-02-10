@@ -7,4 +7,4 @@ This wiki contains technical and user documentation.
 ***
 
 Project is free to study and use. The goal of the project is to develop our skills and present them to others. </br>
-You can find out more about this in the [about project](https://github.com/MadTiger2409/AutomobileService/wiki/About-project) section .
+You can find out more about this in the [about project](About-project) section .
