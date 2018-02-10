@@ -61,7 +61,7 @@
 <td align="center">Brand</td>
 <td align="center">Brand</td>
 <td align="center">public</td>
-<td align="center">Brand ID for 'one to many' relationship in Entity Framework Core.</td>
+<td align="center">Brand virtual variable for 'one to many' relationship in Entity Framework Core.</td>
 </tr>
 
 <tr>
