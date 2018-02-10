@@ -102,4 +102,25 @@
 <td align="center">private</td>
 <td align="center">A method for validating and setting the brand name. Throws an <i>ForbiddenValueException</i> if the name of the brand does not pass the validation.</td>
 </tr>
+
+<tr>
+<td align="center">SetModel()</td>
+<td align="center">void</td>
+<td align="center">public</td>
+<td align="center">A method for validating and setting the model name. Throws an <i>ForbiddenValueException</i> if the name of the brand does not pass the validation.</td>
+</tr>
+
+<tr>
+<td align="center">SetHorsepower()</td>
+<td align="center">void</td>
+<td align="center">public</td>
+<td align="center">A method for validating and setting the number of horsepower. Throws an <i>ForbiddenValueException</i> if the name of the brand does not pass validation.</td>
+</tr>
+
+<tr>
+<td align="center">SetGeneration()</td>
+<td align="center">void</td>
+<td align="center">public</td>
+<td align="center">A method for validating and setting the generation number. Throws an <i>ForbiddenValueException</i> if the name of the brand does not pass validation.</td>
+</tr>
 </table>
