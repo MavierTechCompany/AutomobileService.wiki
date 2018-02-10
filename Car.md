@@ -130,4 +130,11 @@
 <td align="center">public</td>
 <td align="center">An overridden method to check if two objects are equal.</td>
 </tr>
+
+<tr>
+<td align="center">IsEqual()</td>
+<td align="center">bool</td>
+<td align="center">private</td>
+<td align="center">A method that compares two objects for equality. Used by the <i>Equals()</i> method.</td>
+</tr>
 </table>
