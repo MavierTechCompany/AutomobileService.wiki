@@ -1,7 +1,6 @@
 ### General
 <ul type="circle">
 <li><a href="Home">Home</a></li>
-<li><a href="About-project">About project</a></li>
 </ul>
 
 ### Technical documentation
