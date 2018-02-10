@@ -71,3 +71,35 @@
 <td align="center">List of projects for 'one to many' relationship in Entity Framework Core.</td>
 </tr>
 </Table>
+
+### Methods
+
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td align="center">Car()</td>
+<td align="center">-</td>
+<td align="center">public</td>
+<td align="center">Constructor initializing all object fields, including those related to EF.</td>
+</tr>
+
+<tr>
+<td align="center">Update()</td>
+<td align="center">void</td>
+<td align="center">public</td>
+<td align="center">The method used to update the model, horsepower, generation and date of production.</td>
+</tr>
+
+<tr>
+<td align="center">SetBrandName()</td>
+<td align="center">void</td>
+<td align="center">private</td>
+<td align="center">A method for validating and setting the brand name. Throws an <i>ForbiddenValueException</i> if the name of the brand does not pass the validation.</td>
+</tr>
+</table>
