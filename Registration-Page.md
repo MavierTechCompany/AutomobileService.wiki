@@ -34,7 +34,7 @@
 
 <tr>
 <td>3.</td>
-<td>Inscription: Registration</td>
+<td>Textbox: Registration</td>
 <td>
 <ul>
 <li>It is responsive</li>
@@ -47,7 +47,7 @@
 
 <tr>
 <td>4.</td>
-<td>Inscription: Login</td>
+<td>Textbox: Login</td>
 <td>
 <ul>
 <li>It's responsive</li>
@@ -61,7 +61,7 @@
 
 <tr>
 <td>5.</td>
-<td>Inscription: Email</td>
+<td>Textbox: Email</td>
 <td>
 <ul>
 <li>It's responsive</li>
@@ -76,7 +76,7 @@
 
 <tr>
 <td>6.</td>
-<td>Inscription: Phone number</td>
+<td>Textbox: Phone number</td>
 <td>
 <ul>
 <li>It's responsive</li>
@@ -89,7 +89,7 @@
 
 <tr>
 <td>7.</td>
-<td>Inscription: Password</td>
+<td>Textbox: Password</td>
 <td>
 <ul>
 <li>It's responsive</li>
@@ -104,7 +104,7 @@
 
 <tr>
 <td>8.</td>
-<td>Inscription: Repeat password</td>
+<td>Textbox: Repeat password</td>
 <td>
 <ul>
 <li>It's responsive</li>
