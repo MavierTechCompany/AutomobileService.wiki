@@ -177,4 +177,14 @@
 </ul>
 </td>
 </tr>
+
+<tr>
+<td>14.</td>
+<td>Footer</td>
+<td>
+<ul>
+<li>Same as for the home page</li>
+</ul>
+</td>
+</tr>
 </table>
