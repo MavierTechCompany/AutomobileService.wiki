@@ -16,4 +16,5 @@
 <li><a href="Project">Project</a></li>
 <li><a href="User">User</a></li></li>
 </ul>
+<li>UI Test Cases</li>
 </ol>
