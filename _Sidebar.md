@@ -20,5 +20,6 @@
 <ul>
 <li><a href="Home-Page">Home Page</a></li>
 <li><a href="Registration-Page">Registration Page</a></li>
+<li><a href="Regulations-Page">Regulations Page</a></li>
 </ul></li>
 </ol>
