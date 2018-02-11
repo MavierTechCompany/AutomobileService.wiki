@@ -14,7 +14,10 @@
 <li><a href="CompanyAddress">CompanyAddress</a></li>
 <li><a href="Entity">Entity</a></li>
 <li><a href="Project">Project</a></li>
-<li><a href="User">User</a></li></li>
-</ul>
-<li>UI Test Cases</li>
+<li><a href="User">User</a></li>
+</ul></li>
+<li>UI Test Cases
+<ul>
+<li><a href="Home-Page">Home Page</a></li>
+</ul></li>
 </ol>
