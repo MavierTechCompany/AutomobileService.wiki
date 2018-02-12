@@ -18,7 +18,7 @@
 </ul></li>
 <li>UI Test Cases
 <ul>
-<li><a href="About-Us-Page">About Us Page</a></li>
+<li><a href="Contact-Page">Contact Page</a></li>
 <li><a href="Home-Page">Home Page</a></li>
 <li><a href="Registration-Page">Registration Page</a></li>
 <li><a href="Regulations-Page">Regulations Page</a></li>
