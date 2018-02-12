@@ -20,7 +20,7 @@
 <td>Content</td>
 <td>
 <ul>
-<li>It has the words "About Us" above the div with the information</li>
+<li>It has the words "Contact" above the div with the information</li>
 <li>It has a button "Send an email", allowing you to send a contact email</li>
 <li>It has a contact form</li>
 </ul>
