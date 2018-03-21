@@ -26,7 +26,7 @@
 <td align="center">CommenterId</td>
 <td align="center">int</td>
 <td align="center">public</td>
-<td align="center">User ID 'one to many' relationship in Entity Framework Core.</td>
+<td align="center">User ID for 'one to many' relationship in Entity Framework Core.</td>
 </tr>
 
 <tr>
