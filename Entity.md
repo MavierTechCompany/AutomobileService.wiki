@@ -3,7 +3,6 @@
 * This class is a base to all model-classes in _AutomobileService_.
 * This class is responsible for delivering base properties and methods to other model-classes.
 * This class contains methods responsible for acting on it.
-* This class inherits from the Entity class.
 
 ### Properties
 
