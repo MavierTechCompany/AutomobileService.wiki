@@ -3,6 +3,8 @@
 <li><a href="Home">Home</a></li>
 </ul>
 
+***
+
 ### Technical documentation
 <ol type="1">
 <li>Models
@@ -16,6 +18,12 @@
 <li><a href="Project">Project</a></li>
 <li><a href="User">User</a></li>
 </ul></li>
+</ol>
+
+***
+
+### Tests
+<ol type="1">
 <li>UI Test Cases
 <ul>
 <li><a href="Contact-Page">Contact Page</a></li>
