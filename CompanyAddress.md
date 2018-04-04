@@ -42,3 +42,44 @@
 <td align="center">public</td>
 <td align="center">The name of the street where the company is located.</td>
 </tr>
+
+<tr>
+<td align="center">BuildingNumber</td>
+<td align="center">int</td>
+<td align="center">public</td>
+<td align="center">The number of the building located at the indicated street.</td>
+</tr>
+
+<tr>
+<td align="center">FlatNumber</td>
+<td align="center">int</td>
+<td align="center">public</td>
+<td align="center">The number of the flat in the indicated building.</td>
+</tr>
+
+<tr>
+<td align="center">ZipCode</td>
+<td align="center">string</td>
+<td align="center">public</td>
+<td align="center">Zip code of the city in which the company is located.</td>
+</tr>
+
+</table>
+
+### Methods
+
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td align="center">CompanyAddress</td>
+<td align="center">-</td>
+<td align="center">public</td>
+<td align="center">Constructor initializing all object fields, including those related to Entity Framework Core.</td>
+</tr>
+</table>
