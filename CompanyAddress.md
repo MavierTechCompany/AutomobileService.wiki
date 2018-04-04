@@ -64,6 +64,19 @@
 <td align="center">Zip code of the city in which the company is located.</td>
 </tr>
 
+<tr>
+<td align="center">CompanyId</td>
+<td align="center">int</td>
+<td align="center">public</td>
+<td align="center">Company ID for 'one to one' relationship in Entity Framework Core.</td>
+</tr>
+
+<tr>
+<td align="center">Company</td>
+<td align="center">Company</td>
+<td align="center">public</td>
+<td align="center">Virtual company variable for 'one to one' relationship in Entity Framework Core.</td>
+</tr>
 </table>
 
 ### Methods
@@ -82,4 +95,6 @@
 <td align="center">public</td>
 <td align="center">Constructor initializing all object fields, including those related to Entity Framework Core.</td>
 </tr>
+
+
 </table>
