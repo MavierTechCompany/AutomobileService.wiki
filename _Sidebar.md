@@ -19,16 +19,3 @@
 <li><a href="User">User</a></li>
 </ul></li>
 </ol>
-
-***
-
-### Tests
-<ol type="1">
-<li>UI Test Cases
-<ul>
-<li><a href="Contact-Page">Contact Page</a></li>
-<li><a href="Home-Page">Home Page</a></li>
-<li><a href="Registration-Page">Registration Page</a></li>
-<li><a href="Regulations-Page">Regulations Page</a></li>
-</ul></li>
-</ol>
